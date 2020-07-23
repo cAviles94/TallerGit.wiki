@@ -7,5 +7,3 @@
 7. Para subir los archivos que se ubiquen en el staging area es necesario utilizar el comando commit -m"", para subir todos los archivos y agregarles un comentario al mismo tiempo.
 8. Utilizar el comando push para guardar los cambios realizados en la página del repositorio. 
 
-A continuación, se mostrarán imágenes de las dos maneras posibles para hacer el commit.
-![Screenshot 1](file:///D:/Users/Carlos/Documents/Universidad/Fid%C3%A9litas/Calidad_Software/Taller_Git/imagen_Gitbash1.png)
